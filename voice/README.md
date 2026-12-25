@@ -42,20 +42,23 @@ Work Assistant（以下简称 WA）的「本地语音输入」功能需要一套
 
 ### 方式二：PowerShell 命令下载
 
-把下面三行保存为脚本运行，或在 PowerShell 中逐行执行：
+把下面的内容整体复制到 PowerShell 中执行即可，不需要安装 Git。文件会保存到当前用户的「下载」文件夹，下载完成后自动校验，最后一行输出 `True` 表示文件完整。
 
 ```powershell
-$url = 'https://raw.gitcode.com/LancelotFun/Work-Assistant-release-repo/raw/main/voice/WA-Voice-Zipformer-Qwen3-0.6B-x64.exe'
-$out = "$env:USERPROFILE\Downloads\WA-Voice-Zipformer-Qwen3-0.6B-x64.exe"
-Invoke-WebRequest -Uri $url -OutFile $out
+$ProgressPreference = 'SilentlyContinue'
+[Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
+$repo = 'LancelotFun/Work-Assistant-release-repo'
+$sha  = '4d177be9310382175a47bd88650e5cf3748459b49c5745abd1de39d8710981ca'
+$size = 938493304
+$out  = "$env:USERPROFILE\Downloads\WA-Voice-Zipformer-Qwen3-0.6B-x64.exe"
+# 安装程序以 Git LFS 存储：先向仓库查询它的真实下载地址，再下载
+$body = @{ operation = 'download'; transfers = @('basic'); objects = @(@{ oid = $sha; size = $size }) } | ConvertTo-Json -Depth 5 -Compress
+$batch = Invoke-RestMethod -Method Post -Uri "https://gitcode.com/$repo.git/info/lfs/objects/batch" -ContentType 'application/vnd.git-lfs+json' -Headers @{ Accept = 'application/vnd.git-lfs+json' } -Body $body
+Invoke-WebRequest -Uri $batch.objects[0].actions.download.href -OutFile $out
+(Get-FileHash $out -Algorithm SHA256).Hash -eq $sha.ToUpper()
 ```
 
-下载完成后校验文件，输出的值应与下面的值一致：
-
-```powershell
-(Get-FileHash $out -Algorithm SHA256).Hash
-# 4D177BE9310382175A47BD88650E5CF3748459B49C5745ABD1DE39D8710981CA
-```
+文件约 895 MB，下载时间取决于网速。如果下载中断，重新执行同样的命令即可。这段命令已在 Windows 自带的 PowerShell 5.1 下实测通过。
 
 ### 方式三：Git 克隆
 
