@@ -71,9 +71,9 @@ git clone https://gitcode.com/LancelotFun/Work-Assistant-release-repo.git
 
 ## 5. 安装了哪些文件
 
-安装位置是 `%LOCALAPPDATA%\WorkAssistant\voice-v1`，共 12 个资源文件和 3 个许可文件。
+安装位置是 `%LOCALAPPDATA%\WorkAssistant\voice-v1`，共 13 个资源文件和 3 个许可文件。
 
-流式识别（实时字幕）所需的文件，位于 `voice-v1` 根目录：
+流式识别（实时字幕）所需的文件，以及第二遍识别前使用的降噪模型，位于 `voice-v1` 根目录：
 
 | 文件 | 大小（字节） | SHA-256 |
 |---|---|---|
@@ -81,6 +81,7 @@ git clone https://gitcode.com/LancelotFun/Work-Assistant-release-repo.git
 | decoder.onnx | 13,876,468 | D91B63C84F27F1D822244CED4CC2B9F7FB8A60A328F13B860408B8889DD0A0ED |
 | joiner.onnx | 3,259,918 | 16E901969495D5704A27A929E396A2FF9CC6FBFDEAFDC6418E8C88B370113AF6 |
 | tokens.txt | 56,317 | A8E0E4EC53810E433789B54A5C0134A7EAA2FFCA595A6334D54C00DA858841D3 |
+| gtcrn_simple.onnx（降噪模型） | 535,638 | E77603AC0C23DAC3227DD2D7135B3A585CBEE2679048AECFA886657D3AE1B534 |
 | onnxruntime.dll | 17,799,168 | 7F66F939A881BAF4F46A2216496798EDF4A1429878B646D12674AA62F27D8A25 |
 | sherpa-onnx-c-api.dll | 5,864,960 | ED3560D8ABD22766F97C873C00E51701FA92BE2A2B9A20646E21A8CDE681FB6A |
 
