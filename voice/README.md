@@ -3,8 +3,8 @@
 Work Assistant（以下简称 WA）的「本地语音输入」功能需要一套离线识别资源。这套资源**不包含在 WA 主程序里**，需要单独安装。本文档说明如何下载、安装、验证，以及遇到问题时如何处理。
 
 - 安装程序：`voice/WA-Voice-Zipformer-Qwen3-0.6B-x64.exe`
-- 大小：938,493,304 字节（约 895 MB）
-- SHA-256：`4D177BE9310382175A47BD88650E5CF3748459B49C5745ABD1DE39D8710981CA`
+- 大小：938,620,161 字节（约 895 MB）
+- SHA-256：`2BF5772DD951091CF129D07782F277C61A0B8C3E9492E8D91FCBBC2F96B582E6`
 - 存储方式：文件以 Git LFS 存储，仓库中只保存一个很小的指针文件
 
 ## 1. 系统要求
@@ -48,8 +48,8 @@ Work Assistant（以下简称 WA）的「本地语音输入」功能需要一套
 $ProgressPreference = 'SilentlyContinue'
 [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
 $repo = 'LancelotFun/Work-Assistant-release-repo'
-$sha  = '4d177be9310382175a47bd88650e5cf3748459b49c5745abd1de39d8710981ca'
-$size = 938493304
+$sha  = '2bf5772dd951091cf129d07782f277c61a0b8c3e9492e8d91fcbbc2f96b582e6'
+$size = 938620161
 $out  = "$env:USERPROFILE\Downloads\WA-Voice-Zipformer-Qwen3-0.6B-x64.exe"
 # 安装程序以 Git LFS 存储：先向仓库查询它的真实下载地址，再下载
 $body = @{ operation = 'download'; transfers = @('basic'); objects = @(@{ oid = $sha; size = $size }) } | ConvertTo-Json -Depth 5 -Compress
