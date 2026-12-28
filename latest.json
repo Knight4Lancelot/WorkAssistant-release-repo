@@ -8,10 +8,10 @@
     "publishedAt": "2026-12-28T14:21:42.625Z"
   },
   "debug": {
-    "version": "1.6.19-debug",
-    "gitBlobSha": "f7346f172f3e60ecd7d26ff6afabc24bdd16fe36",
-    "sha256": "415626c74abdf544106b93021c939fb03e4b5d8d8970a5b66b9af2c7ee8e7836",
-    "size": 104172032,
-    "publishedAt": "2026-12-28T14:20:02.598Z"
+    "version": "1.6.20-debug",
+    "gitBlobSha": "574acde7f6e6fefe897198510aab2a91972577c3",
+    "sha256": "1515f4cec0e059435ac182fdf3dcf0587b14d16a5aca083c6550d4ebb061d8fe",
+    "size": 104142848,
+    "publishedAt": "2026-12-28T14:25:05.181Z"
   }
 }
