@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "release": {
+    "version": "1.6.0",
+    "gitBlobSha": "5cc704c6e851d9af16323f05cc5a27052eb40779",
+    "sha256": "3086235fd515581e7cc4fbdf253f2453617b2d315e112f8adf8e67f6c1ba9308",
+    "size": 103736320,
+    "publishedAt": "2026-12-28T17:14:51+08:00"
+  },
+  "debug": {
+    "version": "1.6.19-debug",
+    "gitBlobSha": "f7346f172f3e60ecd7d26ff6afabc24bdd16fe36",
+    "sha256": "415626c74abdf544106b93021c939fb03e4b5d8d8970a5b66b9af2c7ee8e7836",
+    "size": 104172032,
+    "publishedAt": "2026-12-28T14:20:02.598Z"
+  }
+}
