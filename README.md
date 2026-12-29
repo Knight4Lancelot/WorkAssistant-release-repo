@@ -8,4 +8,4 @@
 
 每个版本目录内是独立完整的 `WorkAssistant.exe` 单文件，可直接运行。
 
-<!-- WA-LATEST-V1 {"schemaVersion":1,"release":{"version":"1.6.0","gitBlobSha":"830f0643658591e9bd342d226b9d154e838f1cba","sha256":"b6987fcf17dd27456fec5e4f6222feed41db84c728198ea6c82ef1983bd4d873","size":104168960,"publishedAt":"2026-12-28T14:26:26.246Z"},"debug":{"version":"1.6.25-debug","gitBlobSha":"2883253b9422d5764f7176a0ab1079fc3ffa4c40","sha256":"e5158b0625ccb3b8e8c1d88cd3e6b89a489d0c3bdc56da17422d4dfe35af390f","size":102709248,"publishedAt":"2026-12-29T16:47:25.262Z"}} -->
+<!-- WA-LATEST-V1 {"schemaVersion":1,"release":{"version":"1.6.0","gitBlobSha":"830f0643658591e9bd342d226b9d154e838f1cba","sha256":"b6987fcf17dd27456fec5e4f6222feed41db84c728198ea6c82ef1983bd4d873","size":104168960,"publishedAt":"2026-12-28T14:26:26.246Z"},"debug":{"version":"1.6.26-debug","gitBlobSha":"f559ad52c3cd7e08e58ff2097fc87f41de120f7d","sha256":"ec354af9eaa17edddfb573636d1d74d2b57fd88b8b39cc5d7a9a635591204f0a","size":102426112,"publishedAt":"2026-12-29T17:37:35.283Z"}} -->
